@@ -10,7 +10,7 @@ Test interazione
 * "Come stai?"
 
 ## Credits
-Tomaas
+Tommaso Colafiglio
 
 ## Category
 **Information**
